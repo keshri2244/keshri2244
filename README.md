@@ -1,6 +1,6 @@
 <div align="center">
 
-# Hi 👋, I'm [Rahul Keshari ]
+# Hi 👋, I'm Rahul Keshari 
 
 ### Machine Learning Engineer | Gen AI Developer | Data Analyst
 
@@ -12,7 +12,7 @@ I build end-to-end AI pipelines, retrieval-augmented generation (RAG) systems, a
 
 ## 🧑‍💻 About Me
 
-* 🎓 B.Tech student at KCC Institute of Technology and Management (AKTU)
+* 🎓 B.Tech final year  student at KCC Institute of Technology and Management (AKTU)
 * 🤖 Specializing in **Machine Learning, Generative AI, and Data Analytics**
 * 🛠️ Currently building **RAG pipelines**, vector store workflows, and predictive analytics platforms
 * 📊 Experienced in turning raw data into actionable insights and deploying ML models via FastAPI, Flask, and Streamlit
